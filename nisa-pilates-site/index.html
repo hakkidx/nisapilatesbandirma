@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Nisa Pilates Stüdyo | Bandırma Reformer-Cadillac, Hamile Pilatesi &amp; Kadınlara Özel Masaj</title>
+  <meta name="description" content="Bandırma İhsaniye'de TCF 2. Kademe Antrenör eşliğinde Reformer-Cadillac, Grup Reformer, Hamile Pilatesi, Fonksiyonel-Kardiyo ve M.E.B. Onaylı Sadece Kadınlara Özel Masaj." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="Nisa Pilates Stüdyo" />
+  <meta property="og:title" content="Nisa Pilates Stüdyo | Bandırma Reformer-Cadillac, Hamile Pilatesi &amp; Kadınlara Özel Masaj" />
+  <meta property="og:description" content="Bandırma İhsaniye'de TCF 2. Kademe Antrenör eşliğinde Reformer-Cadillac, Grup Reformer, Hamile Pilatesi, Fonksiyonel-Kardiyo ve M.E.B. Onaylı Sadece Kadınlara Özel Masaj." />
+  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+  <meta name="theme-color" content="#3E5042" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231C1917'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23F6F3EE' font-family='Georgia,serif' font-style='italic' font-size='34'%3EN%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SportsActivityLocation",
+    "name": "Nisa Pilates Stüdyo",
+    "description": "Bandırma İhsaniye’de Reformer-Cadillac, Grup Reformer, Hamile Pilatesi, Fonksiyonel-Kardiyo ve kadınlara özel profesyonel masaj.",
+    "telephone": "+905444631874",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "İhsaniye Mahallesi, 722. Sokak, Hidayet Çakmak Apt. No:50",
+      "postalCode": "10200",
+      "addressLocality": "Bandırma",
+      "addressRegion": "Balıkesir",
+      "addressCountry": "TR"
+    },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+      "opens": "08:00",
+      "closes": "21:00"
+    }]
+  }
+  </script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="cursor-aura" id="cursorAura"></div>
+
+  <header>
+    <div class="nav-shell">
+      <a href="index.html" class="brand">
+        <div class="brand-mark">N</div>
+        <div class="brand-text">
+          <strong>Nisa Pilates</strong>
+          <span>Bandırma Stüdyo</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="programlar.html">Pilates Programları</a></li>
+        <li><a href="masaj.html" class="nav-spa-pill">Kadınlara Özel Masaj</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda &amp; Yorumlar</a></li>
+        <li><a href="iletisim.html">İletişim &amp; Konum</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="tel:+905444631874" class="btn btn-outline" style="padding:10px 16px;">0544 463 18 74</a>
+        <a href="https://wa.me/905444631874?text=Merhaba%20Nisa%20Pilates%20St%C3%BCdyo%2C%20seanslar%20ve%20randevu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-primary" style="padding:10px 18px;">Randevu Al</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menüyü Aç">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-panel">
+      <div>
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <strong class="serif" style="font-size:1.55rem;">Nisa Pilates</strong>
+          <button id="mobileClose" aria-label="Menüyü Kapat" style="background:none; border:none; font-size:1.55rem; cursor:pointer; color:var(--ink);">✕</button>
+        </div>
+        <nav>
+          <a href="index.html">Ana Sayfa</a>
+          <a href="programlar.html">Pilates Programları</a>
+          <a href="masaj.html">Kadınlara Özel Masaj</a>
+          <a href="hakkimizda.html">Hakkımızda &amp; Yorumlar</a>
+          <a href="iletisim.html">İletişim &amp; Konum</a>
+        </nav>
+      </div>
+      <div style="display:grid; gap:10px;">
+        <a href="https://wa.me/905444631874?text=Merhaba%2C%20pilates%20ve%20masaj%20randevusu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-sage">WhatsApp'tan Yaz</a>
+        <a href="tel:+905444631874" class="btn btn-outline">+90 544 463 18 74</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" id="liveStatusDot"></span>
+            <span id="liveStatusText">Bandırma İhsaniye · Pzt–Cmt 08:00–21:00</span>
+          </div>
+
+          <h1>
+            Güçlenen beden, <br />
+            <span class="italic-accent">dingin bir nefes.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Bandırma İhsaniye’de <strong>TCF 2. Kademe Antrenör</strong> eşliğinde Reformer-Cadillac, Grup Reformer, Hamile Pilatesi
+            ve Fonksiyonel-Kardiyo. Seansların yanında <strong>yalnızca kadınlara özel profesyonel masaj</strong> ile bütüncül bir yenilenme.
+          </p>
+
+          <div class="cred-badges">
+            <span class="cred-chip">✓ TCF 2. Kademe Antrenör</span>
+            <a href="masaj.html" class="cred-chip spa-chip" style="text-decoration:none;">✦ M.E.B. Onaylı · Kadınlara Özel Masaj →</a>
+          </div>
+
+          <div class="hero-cta">
+            <a href="programlar.html" class="btn btn-primary">Pilates Programlarını İncele →</a>
+            <a href="masaj.html" class="btn btn-outline">Kadınlara Özel Masaj Sayfası</a>
+          </div>
+
+          <div class="hero-trust-row">
+            <div class="trust-stat">
+              <strong><span class="live-rating-score">5.0</span> ★</strong>
+              <span>Google Tam Puan</span>
+            </div>
+            <div class="trust-stat">
+              <strong class="live-review-count">143</strong>
+              <span>Google Yorumu</span>
+            </div>
+            <div class="trust-stat">
+              <strong>6 Gün</strong>
+              <span>08:00 – 21:00 Esnek Seans</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="kinetic-stage">
+            <div class="stage-top">
+              <div class="tcf-badge">TCF 2. Kademe &amp; M.E.B. Sertifikalı</div>
+              <a href="hakkimizda.html#yorumlar" class="google-float">
+                <svg width="20" height="20" viewBox="0 0 48 48" aria-hidden="true">
+                  <path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.7-.4-3.9z"/>
+                  <path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34 6 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/>
+                  <path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/>
+                  <path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.7-.4-3.9z"/>
+                </svg>
+                <div>
+                  <div class="stars">★★★★★</div>
+                  <strong><span class="live-rating-score">5.0</span> / 5.0</strong>
+                  <small><span class="live-review-count">143</span> Google Yorumu</small>
+                </div>
+              </a>
+            </div>
+
+            <div class="breath-center">
+              <div class="breath-ring-wrap" id="breathTrigger" title="Pilates nefes ritmini başlat">
+                <div class="breath-ring-outer"></div>
+                <div class="breath-ring-core" id="breathCore">
+                  <div class="breath-label" id="breathLabel">Nefes</div>
+                  <div class="breath-sub" id="breathSub">Denemek için tıkla</div>
+                </div>
+              </div>
+              <button class="breath-btn" id="breathToggleBtn" type="button">▶ 4-2-6 Pilates Nefes Ritmini Başlat</button>
+            </div>
+
+            <div class="stage-bottom">
+              <p>“Doğru teknikle güçlen, profesyonel masajla tamamen yenilen.”</p>
+              <span>İhsaniye Mah. 722. Sok.<br />Bandırma / Balıkesir</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee-wrap" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-item">Reformer – Cadillac <span class="marquee-dot"></span></div>
+        <div class="marquee-item">Aletli Pilates <span class="marquee-dot"></span></div>
+        <div class="marquee-item">Grup Reformer Pilates <span class="marquee-dot"></span></div>
+        <div class="marquee-item">Hamile Pilatesi <span class="marquee-dot"></span></div>
+        <div class="marquee-item">Fonksiyonel – Kardiyo <span class="marquee-dot"></span></div>
+        <div class="marquee-item">M.E.B. Onaylı Kadınlara Özel Masaj <span class="marquee-dot"></span></div>
+        <div class="marquee-item">TCF 2. Kademe Antrenör <span class="marquee-dot"></span></div>
+        <div class="marquee-item">Reformer – Cadillac <span class="marquee-dot"></span></div>
+        <div class="marquee-item">Aletli Pilates <span class="marquee-dot"></span></div>
+        <div class="marquee-item">Grup Reformer Pilates <span class="marquee-dot"></span></div>
+        <div class="marquee-item">Hamile Pilatesi <span class="marquee-dot"></span></div>
+        <div class="marquee-item">Fonksiyonel – Kardiyo <span class="marquee-dot"></span></div>
+        <div class="marquee-item">M.E.B. Onaylı Kadınlara Özel Masaj <span class="marquee-dot"></span></div>
+        <div class="marquee-item">TCF 2. Kademe Antrenör <span class="marquee-dot"></span></div>
+      </div>
+    </div>
+
+    <!-- CORE PILATES OVERVIEW -->
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Uzmanlık Alanlarımız</span>
+            <h2>Hedefine göre şekillenen <span class="italic-accent">pilates &amp; antrenman</span> seansları.</h2>
+          </div>
+          <p>
+            Tüm seanslarımız TCF 2. Kademe Antrenör kontrolünde, seviyenize ve vücut yapınıza göre planlanır.
+          </p>
+        </div>
+
+        <div class="programs-grid">
+          <article class="program-card featured span-6 reveal">
+            <div>
+              <div class="prog-top">
+                <span class="prog-tag">Özel Ekipman</span>
+                <span class="prog-num">01</span>
+              </div>
+              <h3>Reformer – Cadillac &amp; Aletli Pilates</h3>
+              <p class="prog-desc">
+                Omurga hizasını koruyan, derin core kaslarını güçlendiren ve eklemleri yormadan sıkılaşma sağlayan birebir aletli pilates deneyimi.
+              </p>
+            </div>
+            <div class="prog-footer">
+              <span class="prog-meta">Birebir &amp; Kişiye Özel</span>
+              <a href="programlar.html#reformer" class="prog-link">Detayları İncele <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="program-card span-6 reveal">
+            <div>
+              <div class="prog-top">
+                <span class="prog-tag">Grup Enerjisi</span>
+                <span class="prog-num">02</span>
+              </div>
+              <h3>Grup Reformer Pilates</h3>
+              <p class="prog-desc">
+                Sınırlı kontenjanlı küçük gruplarda her hareketin formu tek tek takip edilerek motivasyonu yüksek düzenli antrenman.
+              </p>
+            </div>
+            <div class="prog-footer">
+              <span class="prog-meta">Kontrollü Küçük Gruplar</span>
+              <a href="programlar.html#grup-reformer" class="prog-link">Detayları İncele <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="program-card span-6 reveal">
+            <div>
+              <div class="prog-top">
+                <span class="prog-tag warm">Anne Adaylarına Özel</span>
+                <span class="prog-num">03</span>
+              </div>
+              <h3>Hamile Pilatesi</h3>
+              <p class="prog-desc">
+                Doktor onaylı, gebelik haftasına uygun nefes, pelvik taban ve bel-sırt rahatlatma odaklı güvenli egzersiz seansları.
+              </p>
+            </div>
+            <div class="prog-footer">
+              <span class="prog-meta">Haftaya Özel Güvenli Akış</span>
+              <a href="programlar.html#hamile" class="prog-link">Detayları İncele <span>→</span></a>
+            </div>
+          </article>
+
+          <article class="program-card span-6 reveal">
+            <div>
+              <div class="prog-top">
+                <span class="prog-tag">Dinamik Kondisyon</span>
+                <span class="prog-num">04</span>
+              </div>
+              <h3>Fonksiyonel – Kardiyo</h3>
+              <p class="prog-desc">
+                Yağ yakımı, dayanıklılık ve günlük yaşam dinamizmini destekleyen, nabzı kontrollü yükselten enerjik seanslar.
+              </p>
+            </div>
+            <div class="prog-footer">
+              <span class="prog-meta">Seviyeye Uyarlanan Tempo</span>
+              <a href="programlar.html#kardiyo" class="prog-link">Detayları İncele <span>→</span></a>
+            </div>
+          </article>
+        </div>
+
+        <div style="text-align:center; margin-top:34px;" class="reveal">
+          <a href="programlar.html" class="btn btn-outline">Tüm Programları Gör →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEDICATED MASSAGE SPOTLIGHT BANNER -->
+    <section style="padding-top:16px;">
+      <div class="container">
+        <div class="massage-showcase reveal">
+          <div class="massage-grid">
+            <div>
+              <span class="eyebrow" style="color:var(--spa-accent);">Ayrı Özel Alan · Sadece Kadınlara Özel</span>
+              <h2 style="font-size:clamp(2.3rem, 4.3vw, 3.5rem); margin-bottom:18px; color:#FFF9F5;">
+                Profesyonel Masaj ile <span class="italic-spa">bedenini ödüllendir.</span>
+              </h2>
+              <p style="color:rgba(246,243,238,0.82); font-size:0.98rem; line-height:1.75; margin-bottom:24px; max-width:540px;">
+                <strong>M.E.B. Onaylı Sertifikalı</strong> uzmanlığımızla Bandırma ve çevresinden yalnızca kadın misafirlerimize
+                tam mahremiyet ve hijyen içinde randevulu masaj hizmeti sunuyoruz.
+              </p>
+
+              <div class="massage-pills">
+                <span class="massage-pill">🎓 M.E.B. Onaylı Sertifikalı</span>
+                <span class="massage-pill">🌸 Sadece Kadınlara Özel</span>
+                <span class="massage-pill">📍 Bandırma ve Çevresi</span>
+                <span class="massage-pill">📩 Randevu ile Hizmet</span>
+              </div>
+
+              <div style="display:flex; flex-wrap:wrap; gap:12px;">
+                <a href="masaj.html" class="btn btn-spa">Masaj Hizmetini &amp; Seansları İncele →</a>
+                <a href="https://wa.me/905444631874?text=Merhaba%2C%20kad%C4%B1nlara%20%C3%B6zel%20profesyonel%20masaj%20hizmeti%20i%C3%A7in%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-ghost-light">WhatsApp'tan Randevu Al</a>
+              </div>
+            </div>
+
+            <div class="massage-features">
+              <div class="massage-feat-card">
+                <strong>Tam Mahremiyet &amp; Huzur</strong>
+                <p>Yalnızca kadın misafirlere ayrılmış, randevu saatinde sadece size özel sakin seans ortamı.</p>
+              </div>
+              <div class="massage-feat-card">
+                <strong>Bölgesel &amp; Tüm Vücut Terapi</strong>
+                <p>Sırt, boyun, omuz tutulmalarına yönelik rahatlatıcı dokunuşlar ve antrenman sonrası kas toparlanması.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE GOOGLE REVIEWS (FEATURABLE API v2) -->
+    <section style="background:var(--bg-alt); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow" id="reviewsLiveBadge">Canlı Google Yorumları</span>
+            <h2>Üyelerimizin gerçek <span class="italic-accent">Google deneyimleri.</span></h2>
+          </div>
+          <p>
+            Google İşletme Profilimizden canlı olarak çekilen <strong class="live-review-count">143</strong> yorum ve <strong class="live-rating-score">5.0</strong> tam puan.
+          </p>
+        </div>
+
+        <div id="googleReviewsMount" data-limit="3" class="reviews-cards-grid reveal"></div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; margin-top:30px;" class="reveal">
+          <a href="hakkimizda.html#yorumlar" class="btn btn-primary">Tüm Yorumları &amp; Yetkinlikleri Gör →</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=Nisa+Pilates+St%C3%BCdyo+%C4%B0hsaniye+722+Sokak+Band%C4%B1rma" target="_blank" rel="noopener" class="btn btn-outline">Google Haritalar'da İncele ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-STEP PROGRAM FINDER QUIZ -->
+    <section>
+      <div class="container">
+        <div class="quiz-card reveal">
+          <div class="quiz-grid">
+            <div>
+              <span class="eyebrow" style="color:var(--spa-accent);">30 Saniyede Kişisel Eşleştirme</span>
+              <h2 style="font-size:clamp(2.2rem, 4vw, 3.3rem); margin-bottom:16px;">
+                Sana en uygun seansı <span class="italic-spa">birlikte seçelim.</span>
+              </h2>
+              <p style="color:rgba(246,243,238,0.8); font-size:0.95rem; margin-bottom:22px;">
+                Pilates veya kadınlara özel masaj ihtiyacını 3 kısa adımda belirle, hazır mesajla tek tıkla WhatsApp’tan randevu oluştur.
+              </p>
+              <div style="font-size:0.8rem; color:rgba(246,243,238,0.6);">
+                ✓ Ücretsiz ön bilgilendirme · ✓ Pazartesi–Cumartesi 08:00–21:00
+              </div>
+            </div>
+
+            <div>
+              <div class="quiz-steps-indicator">
+                <div class="step-pip done" id="pip0"></div>
+                <div class="step-pip" id="pip1"></div>
+                <div class="step-pip" id="pip2"></div>
+              </div>
+              <div id="quizBody"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <strong class="serif" style="font-size:2rem; display:block; margin-bottom:8px;">Nisa Pilates Stüdyo</strong>
+          <p style="max-width:400px; font-size:0.88rem; color:rgba(231,223,211,0.72);">
+            Bandırma'da TCF 2. Kademe Antrenör eşliğinde Reformer-Cadillac, Grup Reformer, Hamile Pilatesi,
+            Fonksiyonel-Kardiyo ve M.E.B. Onaylı Sadece Kadınlara Özel Profesyonel Masaj.
+          </p>
+        </div>
+        <div style="display:flex; gap:40px; flex-wrap:wrap; font-size:0.86rem;">
+          <div>
+            <strong style="display:block; margin-bottom:10px; color:#fff;">Sayfalar</strong>
+            <div style="display:grid; gap:7px;">
+              <a href="index.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">Ana Sayfa</a>
+              <a href="programlar.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">Pilates Programları</a>
+              <a href="masaj.html" style="color:var(--spa-accent); text-decoration:none;">Kadınlara Özel Masaj</a>
+              <a href="hakkimizda.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">Hakkımızda &amp; Google Yorumları</a>
+              <a href="iletisim.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">İletişim &amp; Konum</a>
+            </div>
+          </div>
+          <div>
+            <strong style="display:block; margin-bottom:10px; color:#fff;">İletişim &amp; Adres</strong>
+            <div style="display:grid; gap:7px; color:rgba(231,223,211,0.72);">
+              <span>İhsaniye Mah. 722. Sok. No:50</span>
+              <span>10200 Bandırma / Balıkesir</span>
+              <span>Pzt–Cmt: 08:00 – 21:00</span>
+              <a href="tel:+905444631874" style="color:#fff; text-decoration:none; font-weight:600;">+90 544 463 18 74</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span class="year-now">2026</span> Nisa Pilates Stüdyo · Bandırma / Balıkesir</span>
+        <span>TCF 2. Kademe Antrenör · M.E.B. Onaylı Masaj Sertifikalı</span>
+      </div>
+    </div>
+  </footer>
+
+  <a class="wa-float" target="_blank" rel="noopener"
+     href="https://wa.me/905444631874?text=Merhaba%20Nisa%20Pilates%20St%C3%BCdyo%2C%20pilates%20veya%20masaj%20randevusu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum.">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.03 2C6.5 2 2 6.48 2 12c0 1.98.58 3.82 1.58 5.38L2.5 22l4.77-1.25A9.96 9.96 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2zm5.82 14.12c-.25.7-1.44 1.33-2 1.41-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.77-2.18 1.04-2.48.27-.3.59-.37.79-.37h.57c.18 0 .43-.07.67.51.25.6.84 2.06.92 2.21.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.17.3.77 1.27 1.66 2.06 1.14 1.02 2.11 1.34 2.41 1.49.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.49.22.57.35.07.12.07.72-.18 1.42z"/>
+    </svg>
+    <span>WhatsApp Randevu</span>
+  </a>
+
+  <div class="mobile-dock" role="group" aria-label="Hızlı İletişim">
+    <a href="tel:+905444631874" style="background:var(--ink); color:#F6F3EE;">Hemen Ara</a>
+    <a href="https://wa.me/905444631874?text=Merhaba%20Nisa%20Pilates%20St%C3%BCdyo%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" style="background:#1B8749; color:#fff;">WhatsApp</a>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=Nisa+Pilates+St%C3%BCdyo+%C4%B0hsaniye+722+Sokak+No+50+Band%C4%B1rma" target="_blank" rel="noopener" style="background:#fff; color:var(--ink); border:1px solid var(--border);">Yol Tarifi</a>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
