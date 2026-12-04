@@ -732,7 +732,7 @@ function initHamileCalc() {
     out.hidden = false;
 
     if (Number.isNaN(days) || days < 0 || days > 294) {
-      out.innerHTML = "<strong>Tarihi bir kez daha kontrol eder misin?</strong>Girdiğin tarih 0–42. hafta aralığının dışında kalıyor.";
+      out.innerHTML = "<strong>Tarihi bir kez daha kontrol eder misin?</strong> Girdiğin tarih 0–42. hafta aralığının dışında kalıyor.";
       return;
     }
 
