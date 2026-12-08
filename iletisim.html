@@ -10,7 +10,6 @@
   <meta property="og:site_name" content="Nisa Pilates Stüdyo" />
   <meta property="og:title" content="İletişim, Randevu &amp; Konum | Nisa Pilates Stüdyo Bandırma" />
   <meta property="og:description" content="Nisa Pilates Stüdyo iletişim bilgileri, çalışma saatleri, hızlı WhatsApp randevu formu ve Bandırma İhsaniye harita konumu." />
-  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
   <meta name="theme-color" content="#3E5042" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231C1917'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23F6F3EE' font-family='Georgia,serif' font-style='italic' font-size='34'%3EN%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,9 +18,6 @@
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
-  <div class="scroll-progress" id="scrollProgress"></div>
-  <div class="cursor-aura" id="cursorAura"></div>
-
   <header>
     <div class="nav-shell">
       <a href="index.html" class="brand">
@@ -41,9 +37,9 @@
       </ul>
 
       <div class="nav-actions">
-        <a href="tel:+905444631874" class="btn btn-outline" style="padding:10px 16px;">0544 463 18 74</a>
-        <a href="https://wa.me/905444631874?text=Merhaba%20Nisa%20Pilates%20St%C3%BCdyo%2C%20seanslar%20ve%20randevu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-primary" style="padding:10px 18px;">Randevu Al</a>
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Menüyü Aç">☰</button>
+        <a href="tel:+905444631874" class="btn btn-outline btn-compact">0544 463 18 74</a>
+        <a href="https://wa.me/905444631874?text=Merhaba%20Nisa%20Pilates%20St%C3%BCdyo%2C%20seanslar%20ve%20randevu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-primary btn-compact">Randevu Al</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menüyü Aç"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
       </div>
     </div>
   </header>
@@ -51,9 +47,9 @@
   <div class="mobile-drawer" id="mobileDrawer">
     <div class="mobile-panel">
       <div>
-        <div style="display:flex; justify-content:space-between; align-items:center;">
-          <strong class="serif" style="font-size:1.55rem;">Nisa Pilates</strong>
-          <button id="mobileClose" aria-label="Menüyü Kapat" style="background:none; border:none; font-size:1.55rem; cursor:pointer; color:var(--ink);">✕</button>
+        <div class="drawer-header">
+          <strong class="serif serif-lg">Nisa Pilates</strong>
+          <button id="mobileClose" class="btn-close" aria-label="Menüyü Kapat"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
         </div>
         <nav>
           <a href="index.html">Ana Sayfa</a>
@@ -63,7 +59,7 @@
           <a href="iletisim.html">İletişim &amp; Konum</a>
         </nav>
       </div>
-      <div style="display:grid; gap:10px;">
+      <div class="drawer-actions">
         <a href="https://wa.me/905444631874?text=Merhaba%2C%20pilates%20ve%20masaj%20randevusu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-sage">WhatsApp'tan Yaz</a>
         <a href="tel:+905444631874" class="btn btn-outline">+90 544 463 18 74</a>
       </div>
@@ -89,12 +85,12 @@
 
     <section>
       <div class="container">
-        <div class="location-grid reveal" style="margin-bottom:28px;">
+        <div class="location-grid location-grid-mb">
           <!-- QUICK WHATSAPP BOOKING FORM -->
           <div class="booking-form-card">
             <span class="eyebrow">Hızlı İletişim</span>
-            <h2 style="font-size:2.2rem; margin-bottom:8px;">WhatsApp Ön Randevu Formu</h2>
-            <p style="color:var(--ink-soft); font-size:0.92rem;">
+            <h2 class="h2-contact">WhatsApp Ön Randevu Formu</h2>
+            <p class="p-sm-muted">
               Bilgilerini seçtiğinde mesajın otomatik hazırlanır ve doğrudan stüdyo WhatsApp hattımıza yönlendirilirsin.
             </p>
 
@@ -132,7 +128,7 @@
                 </div>
               </div>
 
-              <div style="margin-top:22px; display:flex; flex-wrap:wrap; gap:12px;">
+              <div class="mt-22 btn-row">
                 <button type="submit" class="btn btn-sage">WhatsApp ile Gönder →</button>
                 <a href="tel:+905444631874" class="btn btn-outline">Doğrudan Ara: 0544 463 18 74</a>
               </div>
@@ -142,16 +138,16 @@
           <!-- HOURS & ADDRESS -->
           <div class="info-panel">
             <div>
-              <div class="status-pill" style="margin-bottom:16px;">
+              <div class="status-pill status-pill-mb">
                 <span class="pulse-dot" id="liveStatusDot"></span>
                 <span id="liveStatusText">Pzt–Cmt 08:00–21:00</span>
               </div>
-              <h3 style="font-size:1.95rem; margin-bottom:12px;">Adres &amp; Çalışma Saatleri</h3>
-              <p style="color:var(--ink-soft); font-size:0.93rem; margin-bottom:14px;">
+              <h3 class="h3-about">Adres &amp; Çalışma Saatleri</h3>
+              <p class="p-contact-1">
                 <strong>Adres:</strong> İhsaniye Mahallesi, 722. Sokak, Hidayet Çakmak Apt. No:50, 10200 Bandırma / Balıkesir
               </p>
-              <p style="color:var(--ink-soft); font-size:0.93rem; margin-bottom:18px;">
-                <strong>Telefon / WhatsApp:</strong> <a href="tel:+905444631874" style="color:var(--ink); font-weight:700; text-decoration:none;">+90 544 463 18 74</a><br />
+              <p class="p-contact-2">
+                <strong>Telefon / WhatsApp:</strong> <a class="footer-tel" href="tel:+905444631874">+90 544 463 18 74</a><br />
                 <strong>Antrenör &amp; Masaj Uzmanı:</strong> Nisa Sözener
               </p>
 
@@ -166,7 +162,7 @@
               </ul>
             </div>
 
-            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <div class="btn-row btn-row-gap10">
               <a href="https://www.google.com/maps/dir/?api=1&destination=Nisa+Pilates+St%C3%BCdyo+%C4%B0hsaniye+722+Sokak+No+50+Band%C4%B1rma" target="_blank" rel="noopener" class="btn btn-primary">
                 Google Haritalar Yol Tarifi ↗
               </a>
@@ -175,7 +171,7 @@
         </div>
 
         <!-- FULL-WIDTH GOOGLE MAP -->
-        <div class="map-frame-wrap reveal">
+        <div class="map-frame-wrap">
           <iframe
             title="Nisa Pilates Stüdyo Bandırma Harita Konumu"
             loading="lazy"
@@ -191,29 +187,29 @@
     <div class="container">
       <div class="footer-top">
         <div>
-          <strong class="serif" style="font-size:2rem; display:block; margin-bottom:8px;">Nisa Pilates Stüdyo</strong>
-          <p style="max-width:400px; font-size:0.88rem; color:rgba(231,223,211,0.72);">
+          <strong class="serif serif-2xl">Nisa Pilates Stüdyo</strong>
+          <p class="footer-desc">
             Bandırma’da kadınlara özel pilates ve masaj stüdyosu: TCF 2. Kademe Antrenör eşliğinde Reformer-Cadillac, Grup Reformer, Hamile Pilatesi, Fonksiyonel-Kardiyo ve M.E.B. Onaylı Masaj.
           </p>
         </div>
-        <div style="display:flex; gap:40px; flex-wrap:wrap; font-size:0.86rem;">
+        <div class="footer-columns">
           <div>
-            <strong style="display:block; margin-bottom:10px; color:#fff;">Sayfalar</strong>
-            <div style="display:grid; gap:7px;">
-              <a href="index.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">Ana Sayfa</a>
-              <a href="programlar.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">Pilates Programları</a>
-              <a href="masaj.html" style="color:var(--spa-accent); text-decoration:none;">Masaj</a>
-              <a href="hakkimizda.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">Hakkımızda &amp; Google Yorumları</a>
-              <a href="iletisim.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">İletişim &amp; Konum</a>
+            <strong class="footer-heading">Sayfalar</strong>
+            <div class="footer-links">
+              <a class="footer-link" href="index.html">Ana Sayfa</a>
+              <a class="footer-link" href="programlar.html">Pilates Programları</a>
+              <a class="footer-link spa" href="masaj.html">Masaj</a>
+              <a class="footer-link" href="hakkimizda.html">Hakkımızda &amp; Google Yorumları</a>
+              <a class="footer-link" href="iletisim.html">İletişim &amp; Konum</a>
             </div>
           </div>
           <div>
-            <strong style="display:block; margin-bottom:10px; color:#fff;">İletişim &amp; Adres</strong>
-            <div style="display:grid; gap:7px; color:rgba(231,223,211,0.72);">
+            <strong class="footer-heading">İletişim &amp; Adres</strong>
+            <div class="footer-contact">
               <span>İhsaniye Mah. 722. Sok. No:50</span>
               <span>10200 Bandırma / Balıkesir</span>
               <span>Pzt–Cmt: 08:00 – 21:00</span>
-              <a href="tel:+905444631874" style="color:#fff; text-decoration:none; font-weight:600;">+90 544 463 18 74</a>
+              <a class="footer-tel" href="tel:+905444631874">+90 544 463 18 74</a>
             </div>
           </div>
         </div>
@@ -234,9 +230,9 @@
   </a>
 
   <div class="mobile-dock" role="group" aria-label="Hızlı İletişim">
-    <a href="tel:+905444631874" style="background:var(--ink); color:#F6F3EE;">Hemen Ara</a>
-    <a href="https://wa.me/905444631874?text=Merhaba%20Nisa%20Pilates%20St%C3%BCdyo%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" style="background:#1B8749; color:#fff;">WhatsApp</a>
-    <a href="https://www.google.com/maps/dir/?api=1&destination=Nisa+Pilates+St%C3%BCdyo+%C4%B0hsaniye+722+Sokak+No+50+Band%C4%B1rma" target="_blank" rel="noopener" style="background:#fff; color:var(--ink); border:1px solid var(--border);">Yol Tarifi</a>
+    <a class="dock-item dock-tel" href="tel:+905444631874">Hemen Ara</a>
+    <a class="dock-item dock-wa" href="https://wa.me/905444631874?text=Merhaba%20Nisa%20Pilates%20St%C3%BCdyo%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp</a>
+    <a class="dock-item dock-map" href="https://www.google.com/maps/dir/?api=1&destination=Nisa+Pilates+St%C3%BCdyo+%C4%B0hsaniye+722+Sokak+No+50+Band%C4%B1rma" target="_blank" rel="noopener">Yol Tarifi</a>
   </div>
 
   <script src="assets/app.js"></script>

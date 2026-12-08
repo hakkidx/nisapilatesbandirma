@@ -10,7 +10,6 @@
   <meta property="og:site_name" content="Nisa Pilates Stüdyo" />
   <meta property="og:title" content="Sadece Kadınlara Özel Profesyonel Masaj | Nisa Pilates Stüdyo Bandırma" />
   <meta property="og:description" content="Bandırma ve çevresinde M.E.B. Onaylı Sertifikalı, sadece kadınlara özel profesyonel masaj hizmeti. Randevulu, hijyenik ve huzurlu ortam." />
-  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
   <meta name="theme-color" content="#3E5042" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231C1917'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23F6F3EE' font-family='Georgia,serif' font-style='italic' font-size='34'%3EN%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,9 +18,6 @@
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
-  <div class="scroll-progress" id="scrollProgress"></div>
-  <div class="cursor-aura" id="cursorAura"></div>
-
   <header>
     <div class="nav-shell">
       <a href="index.html" class="brand">
@@ -41,9 +37,9 @@
       </ul>
 
       <div class="nav-actions">
-        <a href="tel:+905444631874" class="btn btn-outline" style="padding:10px 16px;">0544 463 18 74</a>
-        <a href="https://wa.me/905444631874?text=Merhaba%20Nisa%20Pilates%20St%C3%BCdyo%2C%20seanslar%20ve%20randevu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-primary" style="padding:10px 18px;">Randevu Al</a>
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Menüyü Aç">☰</button>
+        <a href="tel:+905444631874" class="btn btn-outline btn-compact">0544 463 18 74</a>
+        <a href="https://wa.me/905444631874?text=Merhaba%20Nisa%20Pilates%20St%C3%BCdyo%2C%20seanslar%20ve%20randevu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-primary btn-compact">Randevu Al</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menüyü Aç"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
       </div>
     </div>
   </header>
@@ -51,9 +47,9 @@
   <div class="mobile-drawer" id="mobileDrawer">
     <div class="mobile-panel">
       <div>
-        <div style="display:flex; justify-content:space-between; align-items:center;">
-          <strong class="serif" style="font-size:1.55rem;">Nisa Pilates</strong>
-          <button id="mobileClose" aria-label="Menüyü Kapat" style="background:none; border:none; font-size:1.55rem; cursor:pointer; color:var(--ink);">✕</button>
+        <div class="drawer-header">
+          <strong class="serif serif-lg">Nisa Pilates</strong>
+          <button id="mobileClose" class="btn-close" aria-label="Menüyü Kapat"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
         </div>
         <nav>
           <a href="index.html">Ana Sayfa</a>
@@ -63,7 +59,7 @@
           <a href="iletisim.html">İletişim &amp; Konum</a>
         </nav>
       </div>
-      <div style="display:grid; gap:10px;">
+      <div class="drawer-actions">
         <a href="https://wa.me/905444631874?text=Merhaba%2C%20pilates%20ve%20masaj%20randevusu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-sage">WhatsApp'tan Yaz</a>
         <a href="tel:+905444631874" class="btn btn-outline">+90 544 463 18 74</a>
       </div>
@@ -74,18 +70,18 @@
     <!-- DEDICATED SPA HERO -->
     <section class="spa-page-hero">
       <div class="container">
-        <div class="breadcrumb" style="color:rgba(246,243,238,0.62);">
-          <a href="index.html" style="color:rgba(246,243,238,0.82);">Ana Sayfa</a> <span>/</span> <span>Kadınlara Özel Profesyonel Masaj</span>
+        <div class="breadcrumb breadcrumb-spa">
+          <a class="breadcrumb-link" href="index.html">Ana Sayfa</a> <span>/</span> <span>Kadınlara Özel Profesyonel Masaj</span>
         </div>
 
-        <div class="massage-grid" style="margin-top:12px;">
-          <div class="reveal">
-            <span class="eyebrow" style="color:var(--spa-accent);">Sadece Kadınlara Özel Spa &amp; Terapi Alanı</span>
-            <h1 style="font-size:clamp(2.8rem, 5.4vw, 4.7rem); margin-bottom:20px; color:#FFF9F5;">
+        <div class="massage-grid mt-12">
+          <div>
+            <span class="eyebrow eyebrow-spa">Sadece Kadınlara Özel Spa &amp; Terapi Alanı</span>
+            <h1 class="h1-spa">
               Profesyonel Masaj ile <br />
               <span class="italic-spa">derin gevşeme ve yenilenme.</span>
             </h1>
-            <p style="color:rgba(246,243,238,0.82); font-size:1.03rem; line-height:1.76; max-width:560px; margin-bottom:26px;">
+            <p class="p-spa-hero">
               Günlük yaşamın stresi, masa başı kaynaklı sırt-boyun tutulmaları veya yoğun antrenman sonrası kas yorgunluğu için
               <strong>M.E.B. Onaylı Sertifikalı</strong> uzman dokunuşu. Bandırma ve çevresinden yalnızca kadın misafirlerimize
               tam mahremiyet içinde randevulu masaj hizmeti sunuyoruz.
@@ -98,13 +94,13 @@
               <span class="massage-pill">Randevu ile Hizmet</span>
             </div>
 
-            <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <div class="btn-row">
               <a href="#masaj-randevu" class="btn btn-spa">Masaj Randevusu Oluştur →</a>
               <a href="tel:+905444631874" class="btn btn-ghost-light">Telefonla Sor: 0544 463 18 74</a>
             </div>
           </div>
 
-          <div class="massage-features reveal">
+          <div class="massage-features">
             <div class="massage-feat-card">
               <strong>Yalnızca Kadın Misafirlere Özel</strong>
               <p>Seans saatlerinde stüdyonun ilgili bölümü yalnızca size ayrılır. Kendinizi tamamen rahat, güvende ve huzurlu hissedeceğiniz sakin bir atmosfer sunulur.</p>
@@ -125,10 +121,10 @@
     <!-- MASSAGE OPTIONS & BENEFITS -->
     <section>
       <div class="container">
-        <div class="section-head reveal">
+        <div class="section-head">
           <div>
-            <span class="eyebrow" style="color:#844C3B;">İhtiyacına Göre Seans Seçenekleri</span>
-            <h2>Bedeninin sesini dinleyen <span class="italic-accent" style="color:#844C3B;">masaj uygulamaları.</span></h2>
+            <span class="eyebrow eyebrow-terracotta">İhtiyacına Göre Seans Seçenekleri</span>
+            <h2>Bedeninin sesini dinleyen <span class="italic-accent italic-accent-terracotta">masaj uygulamaları.</span></h2>
           </div>
           <p>
             Her seans öncesinde ağrı veya gerginlik hissettiğiniz bölgeler dinlenir, baskı şiddeti sizin konforunuza göre belirlenir.
@@ -136,9 +132,9 @@
         </div>
 
         <div class="spa-cards-grid">
-          <article class="spa-card reveal">
+          <article class="spa-card">
             <div>
-              <span class="prog-tag warm" style="display:inline-block; margin-bottom:16px;">Stres &amp; Zihinsel Dinginlik</span>
+              <span class="prog-tag warm prog-tag-inline">Stres &amp; Zihinsel Dinginlik</span>
               <h3>Klasik Rahatlama Masajı</h3>
               <p class="prog-desc">
                 Ritmik ve akıcı dokunuşlarla sinir sistemini sakinleştiren, kan dolaşımını destekleyen ve günün yorgunluğunu
@@ -147,13 +143,13 @@
             </div>
             <div class="prog-footer">
               <span class="prog-meta">Tüm Vücut · Sakin Tempo</span>
-              <a href="#masaj-randevu" class="prog-link" style="color:#844C3B;">Seç &amp; Randevu Al <span>→</span></a>
+              <a href="#masaj-randevu" class="prog-link prog-link-terracotta">Seç &amp; Randevu Al <span>→</span></a>
             </div>
           </article>
 
-          <article class="spa-card reveal">
+          <article class="spa-card">
             <div>
-              <span class="prog-tag warm" style="display:inline-block; margin-bottom:16px;">Bölgesel Odak</span>
+              <span class="prog-tag warm prog-tag-inline">Bölgesel Odak</span>
               <h3>Sırt, Boyun &amp; Omuz Terapisi</h3>
               <p class="prog-desc">
                 Masa başı çalışma, duruş bozukluğu veya strese bağlı olarak kürek kemiği, boyun ve omuz hattında biriken
@@ -162,13 +158,13 @@
             </div>
             <div class="prog-footer">
               <span class="prog-meta">Üst Vücut Odaklı</span>
-              <a href="#masaj-randevu" class="prog-link" style="color:#844C3B;">Seç &amp; Randevu Al <span>→</span></a>
+              <a href="#masaj-randevu" class="prog-link prog-link-terracotta">Seç &amp; Randevu Al <span>→</span></a>
             </div>
           </article>
 
-          <article class="spa-card reveal">
+          <article class="spa-card">
             <div>
-              <span class="prog-tag warm" style="display:inline-block; margin-bottom:16px;">Antrenman Sonrası</span>
+              <span class="prog-tag warm prog-tag-inline">Antrenman Sonrası</span>
               <h3>Kas Toparlanma &amp; Dinlendirme</h3>
               <p class="prog-desc">
                 Pilates veya kardiyo antrenmanları sonrasında kas liflerindeki gerginliği azaltan, esnekliği koruyan ve
@@ -177,7 +173,7 @@
             </div>
             <div class="prog-footer">
               <span class="prog-meta">Spor Yapan Kadınlara Özel</span>
-              <a href="#masaj-randevu" class="prog-link" style="color:#844C3B;">Seç &amp; Randevu Al <span>→</span></a>
+              <a href="#masaj-randevu" class="prog-link prog-link-terracotta">Seç &amp; Randevu Al <span>→</span></a>
             </div>
           </article>
         </div>
@@ -187,18 +183,18 @@
     <!-- 60 SANİYELİK MASA BAŞI MOLASI -->
     <section>
       <div class="container">
-        <div class="section-head reveal">
+        <div class="section-head">
           <div>
-            <span class="eyebrow" style="color:#844C3B;">Randevuyu Beklerken</span>
-            <h2>60 saniyelik <span class="italic-accent" style="color:#844C3B;">omuz-boyun molası.</span></h2>
+            <span class="eyebrow eyebrow-terracotta">Randevuyu Beklerken</span>
+            <h2>60 saniyelik <span class="italic-accent italic-accent-terracotta">omuz-boyun molası.</span></h2>
           </div>
           <p>Oturduğun yerde yapabileceğin dört basit hareket. Her biri 15 saniye sürer; ağrı hissedersen hemen bırak.</p>
         </div>
-        <div class="break-card reveal">
+        <div class="break-card">
           <div class="break-step" id="breakStep">Hazırsan başlayalım.</div>
           <p class="break-hint" id="breakHint" aria-live="polite">Sırtını dikleştir, omuzlarını bırak ve rahat nefes al.</p>
           <div class="break-meter" aria-hidden="true"><span id="breakBar"></span></div>
-          <div style="display:flex; flex-wrap:wrap; gap:12px; align-items:center;">
+          <div class="btn-row">
             <button type="button" class="btn btn-sage" id="breakBtn">Molayı Başlat</button>
             <a href="#masaj-randevu" class="btn btn-outline" id="breakCta" hidden>Tutulma geçmedi mi? Masaj randevusu al →</a>
           </div>
@@ -207,13 +203,13 @@
     </section>
 
     <!-- INTERACTIVE MASSAGE APPOINTMENT BUILDER -->
-    <section id="masaj-randevu" style="background:var(--bg-alt); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+    <section id="masaj-randevu" class="reviews-section">
       <div class="container">
-        <div class="location-grid reveal">
+        <div class="location-grid">
           <div class="booking-form-card">
-            <span class="eyebrow" style="color:#844C3B;">Randevu Oluştur</span>
-            <h2 style="font-size:2.2rem; margin-bottom:10px;">Kadınlara Özel Masaj Randevusu</h2>
-            <p style="color:var(--ink-soft); font-size:0.92rem;">
+            <span class="eyebrow eyebrow-terracotta">Randevu Oluştur</span>
+            <h2 class="h2-md">Kadınlara Özel Masaj Randevusu</h2>
+            <p class="p-sm-muted">
               Tercihlerini seç, hazır mesajın otomatik oluşsun; tek tıkla WhatsApp üzerinden müsait saat bilgisini al.
             </p>
 
@@ -253,19 +249,19 @@
                 </div>
               </div>
 
-              <div style="margin-top:22px; display:flex; flex-wrap:wrap; gap:12px;">
+              <div class="mt-22 btn-row">
                 <button type="submit" class="btn btn-primary">WhatsApp'tan Randevu İste →</button>
                 <a href="tel:+905444631874" class="btn btn-outline">Hemen Ara</a>
               </div>
             </form>
           </div>
 
-          <div class="info-panel" style="background:var(--spa-dark); color:#F6F3EE; border-color:transparent;">
+          <div class="info-panel info-panel-spa">
             <div>
-              <span class="eyebrow" style="color:var(--spa-accent);">Sık Sorulanlar · Masaj</span>
-              <h3 style="font-size:2rem; margin-bottom:18px; color:#FFF9F5;">Randevu öncesi bilmeniz gerekenler</h3>
+              <span class="eyebrow eyebrow-spa">Sık Sorulanlar · Masaj</span>
+              <h3 class="h3-spa">Randevu öncesi bilmeniz gerekenler</h3>
 
-              <div style="display:grid; gap:16px;">
+              <div class="grid-gap-16">
                 <div class="massage-feat-card">
                   <strong>Sadece kadınlara özel mi?</strong>
                   <p>Evet. Profesyonel masaj hizmetimiz yalnızca kadın misafirlerimize özel olarak, randevulu sistemle sunulmaktadır.</p>
@@ -281,9 +277,9 @@
               </div>
             </div>
 
-            <div style="padding-top:16px; border-top:1px solid rgba(255,255,255,0.12); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px;">
-              <span style="font-size:0.82rem; color:rgba(246,243,238,0.72);">Pzt–Cmt: 08:00 – 21:00</span>
-              <a href="iletisim.html" style="color:var(--spa-accent); font-size:0.86rem; font-weight:600; text-decoration:none;">Harita &amp; Yol Tarifi →</a>
+            <div class="info-footer">
+              <span class="text-sm-muted-spa">Pzt–Cmt: 08:00 – 21:00</span>
+              <a class="footer-link spa" href="iletisim.html">Harita &amp; Yol Tarifi →</a>
             </div>
           </div>
         </div>
@@ -295,29 +291,29 @@
     <div class="container">
       <div class="footer-top">
         <div>
-          <strong class="serif" style="font-size:2rem; display:block; margin-bottom:8px;">Nisa Pilates Stüdyo</strong>
-          <p style="max-width:400px; font-size:0.88rem; color:rgba(231,223,211,0.72);">
+          <strong class="serif serif-2xl">Nisa Pilates Stüdyo</strong>
+          <p class="footer-desc">
             Bandırma’da kadınlara özel pilates ve masaj stüdyosu: TCF 2. Kademe Antrenör eşliğinde Reformer-Cadillac, Grup Reformer, Hamile Pilatesi, Fonksiyonel-Kardiyo ve M.E.B. Onaylı Masaj.
           </p>
         </div>
-        <div style="display:flex; gap:40px; flex-wrap:wrap; font-size:0.86rem;">
+        <div class="footer-columns">
           <div>
-            <strong style="display:block; margin-bottom:10px; color:#fff;">Sayfalar</strong>
-            <div style="display:grid; gap:7px;">
-              <a href="index.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">Ana Sayfa</a>
-              <a href="programlar.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">Pilates Programları</a>
-              <a href="masaj.html" style="color:var(--spa-accent); text-decoration:none;">Masaj</a>
-              <a href="hakkimizda.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">Hakkımızda &amp; Google Yorumları</a>
-              <a href="iletisim.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">İletişim &amp; Konum</a>
+            <strong class="footer-heading">Sayfalar</strong>
+            <div class="footer-links">
+              <a class="footer-link" href="index.html">Ana Sayfa</a>
+              <a class="footer-link" href="programlar.html">Pilates Programları</a>
+              <a class="footer-link spa" href="masaj.html">Masaj</a>
+              <a class="footer-link" href="hakkimizda.html">Hakkımızda &amp; Google Yorumları</a>
+              <a class="footer-link" href="iletisim.html">İletişim &amp; Konum</a>
             </div>
           </div>
           <div>
-            <strong style="display:block; margin-bottom:10px; color:#fff;">İletişim &amp; Adres</strong>
-            <div style="display:grid; gap:7px; color:rgba(231,223,211,0.72);">
+            <strong class="footer-heading">İletişim &amp; Adres</strong>
+            <div class="footer-contact">
               <span>İhsaniye Mah. 722. Sok. No:50</span>
               <span>10200 Bandırma / Balıkesir</span>
               <span>Pzt–Cmt: 08:00 – 21:00</span>
-              <a href="tel:+905444631874" style="color:#fff; text-decoration:none; font-weight:600;">+90 544 463 18 74</a>
+              <a class="footer-tel" href="tel:+905444631874">+90 544 463 18 74</a>
             </div>
           </div>
         </div>
@@ -338,9 +334,9 @@
   </a>
 
   <div class="mobile-dock" role="group" aria-label="Hızlı İletişim">
-    <a href="tel:+905444631874" style="background:var(--ink); color:#F6F3EE;">Hemen Ara</a>
-    <a href="https://wa.me/905444631874?text=Merhaba%20Nisa%20Pilates%20St%C3%BCdyo%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" style="background:#1B8749; color:#fff;">WhatsApp</a>
-    <a href="https://www.google.com/maps/dir/?api=1&destination=Nisa+Pilates+St%C3%BCdyo+%C4%B0hsaniye+722+Sokak+No+50+Band%C4%B1rma" target="_blank" rel="noopener" style="background:#fff; color:var(--ink); border:1px solid var(--border);">Yol Tarifi</a>
+    <a class="dock-item dock-tel" href="tel:+905444631874">Hemen Ara</a>
+    <a class="dock-item dock-wa" href="https://wa.me/905444631874?text=Merhaba%20Nisa%20Pilates%20St%C3%BCdyo%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp</a>
+    <a class="dock-item dock-map" href="https://www.google.com/maps/dir/?api=1&destination=Nisa+Pilates+St%C3%BCdyo+%C4%B0hsaniye+722+Sokak+No+50+Band%C4%B1rma" target="_blank" rel="noopener">Yol Tarifi</a>
   </div>
 
   <script src="assets/app.js"></script>

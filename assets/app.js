@@ -38,7 +38,7 @@ const SITE_CONFIG = {
 };
 
 document.addEventListener("DOMContentLoaded", () => {
-  initScrollAndAura();
+  initTheme();
   initMobileDrawer();
   highlightActiveNav();
   initLiveStatus();
@@ -52,36 +52,41 @@ document.addEventListener("DOMContentLoaded", () => {
   bootFeaturableReviews();
 });
 
-/* 1. Scroll Progress & Ambient Pointer Glow */
-function initScrollAndAura() {
-  const scrollProgress = document.getElementById("scrollProgress");
-  if (scrollProgress) {
-    window.addEventListener("scroll", () => {
-      const h = document.documentElement;
-      const denom = h.scrollHeight - h.clientHeight;
-      const pct = denom > 0 ? (h.scrollTop / denom) * 100 : 0;
-      scrollProgress.style.width = pct + "%";
-    }, { passive: true });
+/* 1. Light/Dark Theme Toggle */
+function initTheme() {
+  const saved = localStorage.getItem('nisa-theme');
+  const systemDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+  const theme = saved || (systemDark ? 'dark' : 'light');
+  document.documentElement.setAttribute('data-theme', theme === 'dark' ? 'dark' : '');
+  localStorage.setItem('nisa-theme', theme);
+
+  const navActions = document.querySelector('.nav-actions');
+  const mobileToggle = document.getElementById('mobileToggle');
+  if (!navActions) return;
+
+  const btn = document.createElement('button');
+  btn.type = 'button';
+  btn.className = 'theme-toggle';
+  btn.setAttribute('aria-label', 'Tema değiştir');
+  btn.innerHTML = theme === 'dark'
+    ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+    : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79"/></svg>';
+
+  btn.addEventListener('click', () => {
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    const next = isDark ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next === 'dark' ? 'dark' : '');
+    localStorage.setItem('nisa-theme', next);
+    btn.innerHTML = next === 'dark'
+      ? '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+      : '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79"/></svg>';
+  });
+
+  if (mobileToggle) {
+    navActions.insertBefore(btn, mobileToggle);
+  } else {
+    navActions.appendChild(btn);
   }
-
-  const aura = document.getElementById("cursorAura");
-  if (aura) {
-    window.addEventListener("pointermove", (e) => {
-      aura.style.left = e.clientX + "px";
-      aura.style.top = e.clientY + "px";
-    }, { passive: true });
-  }
-
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add("visible");
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.1 });
-
-  document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
 }
 
 /* 2. Mobile Navigation Drawer */
@@ -181,7 +186,7 @@ function initBreathingVisualizer() {
     breathCore.className = "breath-ring-core";
     breathLabel.textContent = "Nefes";
     breathSub.textContent = "Denemek için tıkla";
-    breathBtn.textContent = "▶ 4-2-6 Pilates Nefes Ritmini Başlat";
+    breathBtn.textContent = "4-2-6 Pilates Nefes Ritmini Başlat";
   }
 
   function runBreathCycle() {
@@ -213,7 +218,7 @@ function initBreathingVisualizer() {
     if (breathActive) stopBreathing();
     else {
       breathActive = true;
-      breathBtn.textContent = "❚❚ Nefes Ritmini Durdur";
+      breathBtn.textContent = "Nefes Ritmini Durdur";
       runBreathCycle();
     }
   }
@@ -406,8 +411,8 @@ function initProgramFinderQuiz() {
 
       body.innerHTML = `
         <div class="quiz-result-box">
-          <span style="font-size:0.72rem; letter-spacing:0.14em; text-transform:uppercase; color:var(--spa-accent); font-weight:700;">Sana Özel Eşleştirme Hazır</span>
-          <h3 style="font-size:1.82rem; margin:8px 0 10px;">${recTitle}</h3>
+          <span style="font-size:0.72rem; font-weight:600; color:#F6F3EE;">Sana özel eşleştirme hazır</span>
+          <h3 style="font-size:1.82rem; margin:8px 0 10px; color:#F6F3EE;">${recTitle}</h3>
           <p style="font-size:0.89rem; color:rgba(246,243,238,0.82); margin-bottom:14px;">${recExtra}</p>
           <p style="font-size:0.82rem; color:rgba(246,243,238,0.65); margin-bottom:20px;">
             <strong>Seçimlerin:</strong> ${quizAnswers.goal} · ${quizAnswers.level} · ${quizAnswers.time}
@@ -644,7 +649,7 @@ async function bootFeaturableReviews() {
                   <small style="font-size:0.74rem; color:var(--ink-muted);">${escapeHtml(r.date)}</small>
                 </div>
               </div>
-              <span role="img" aria-label="${r.rating} yıldız" style="color:#F4B400; font-size:0.96rem; letter-spacing:1px;">${stars}</span>
+              <span role="img" aria-label="${r.rating} yıldız" style="color:var(--accent); font-size:0.96rem; letter-spacing:0;">${stars}</span>
             </div>
             <p class="review-text">“${escapeHtml(r.text)}”</p>
           </div>

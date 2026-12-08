@@ -10,7 +10,6 @@
   <meta property="og:site_name" content="Nisa Pilates Stüdyo" />
   <meta property="og:title" content="Hakkımızda &amp; Google Yorumları | Nisa Pilates Stüdyo Bandırma" />
   <meta property="og:description" content="Nisa Pilates Stüdyo'nun Bandırma'daki hikayesi, TCF 2. Kademe Antrenör ve M.E.B. Onaylı Masaj belgeleri ile 5.0 puanlı canlı Google yorumları." />
-  <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
   <meta name="theme-color" content="#3E5042" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%231C1917'/%3E%3Ctext x='50%25' y='55%25' text-anchor='middle' dominant-baseline='middle' fill='%23F6F3EE' font-family='Georgia,serif' font-style='italic' font-size='34'%3EN%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -19,9 +18,6 @@
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
-  <div class="scroll-progress" id="scrollProgress"></div>
-  <div class="cursor-aura" id="cursorAura"></div>
-
   <header>
     <div class="nav-shell">
       <a href="index.html" class="brand">
@@ -41,9 +37,9 @@
       </ul>
 
       <div class="nav-actions">
-        <a href="tel:+905444631874" class="btn btn-outline" style="padding:10px 16px;">0544 463 18 74</a>
-        <a href="https://wa.me/905444631874?text=Merhaba%20Nisa%20Pilates%20St%C3%BCdyo%2C%20seanslar%20ve%20randevu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-primary" style="padding:10px 18px;">Randevu Al</a>
-        <button class="mobile-toggle" id="mobileToggle" aria-label="Menüyü Aç">☰</button>
+        <a href="tel:+905444631874" class="btn btn-outline btn-compact">0544 463 18 74</a>
+        <a href="https://wa.me/905444631874?text=Merhaba%20Nisa%20Pilates%20St%C3%BCdyo%2C%20seanslar%20ve%20randevu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-primary btn-compact">Randevu Al</a>
+        <button class="mobile-toggle" id="mobileToggle" aria-label="Menüyü Aç"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></button>
       </div>
     </div>
   </header>
@@ -51,9 +47,9 @@
   <div class="mobile-drawer" id="mobileDrawer">
     <div class="mobile-panel">
       <div>
-        <div style="display:flex; justify-content:space-between; align-items:center;">
-          <strong class="serif" style="font-size:1.55rem;">Nisa Pilates</strong>
-          <button id="mobileClose" aria-label="Menüyü Kapat" style="background:none; border:none; font-size:1.55rem; cursor:pointer; color:var(--ink);">✕</button>
+        <div class="drawer-header">
+          <strong class="serif serif-lg">Nisa Pilates</strong>
+          <button id="mobileClose" class="btn-close" aria-label="Menüyü Kapat"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
         </div>
         <nav>
           <a href="index.html">Ana Sayfa</a>
@@ -63,7 +59,7 @@
           <a href="iletisim.html">İletişim &amp; Konum</a>
         </nav>
       </div>
-      <div style="display:grid; gap:10px;">
+      <div class="drawer-actions">
         <a href="https://wa.me/905444631874?text=Merhaba%2C%20pilates%20ve%20masaj%20randevusu%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" class="btn btn-sage">WhatsApp'tan Yaz</a>
         <a href="tel:+905444631874" class="btn btn-outline">+90 544 463 18 74</a>
       </div>
@@ -89,28 +85,28 @@
     <!-- STORY & CREDENTIALS -->
     <section>
       <div class="container">
-        <div class="reviews-summary-grid reveal">
+        <div class="reviews-summary-grid">
           <div class="google-score-card">
             <div>
-              <span class="prog-tag" style="display:inline-block; margin-bottom:16px;">Stüdyo Yaklaşımımız</span>
-              <h2 style="font-size:2.3rem; margin-bottom:14px;">Neden Nisa Pilates Stüdyo?</h2>
-              <p style="color:var(--ink-soft); font-size:0.95rem; line-height:1.75; margin-bottom:16px;">
+              <span class="prog-tag prog-tag-inline">Stüdyo Yaklaşımımız</span>
+              <h2 class="h2-about">Neden Nisa Pilates Stüdyo?</h2>
+              <p class="p-about">
                 Pilates sadece kas çalıştırmak değildir; nefesi, omurga sağlığını ve beden farkındalığını yeniden kurmaktır.
                 <strong>Nisa Sözener</strong> liderliğindeki stüdyomuzda Reformer-Cadillac aparatlarından Grup Reformer’a,
                 Hamile Pilatesi’nden Fonksiyonel-Kardiyo’ya kadar tüm dersler bilimsel temellerle ilerler.
               </p>
-              <p style="color:var(--ink-soft); font-size:0.95rem; line-height:1.75;">
+              <p class="p-about">
                 Buna ek olarak sunduğumuz <strong>M.E.B. Onaylı Sertifikalı, Sadece Kadınlara Özel Profesyonel Masaj</strong>
                 hizmetiyle üyelerimize antrenman ve dinlenmeyi tek çatı altında birleştirme imkânı sunuyoruz.
               </p>
             </div>
 
-            <div class="cert-strip" style="margin-top:24px;">
-              <div class="cert-mini" style="background:var(--sage-light);">
+            <div class="cert-strip cert-strip-mt">
+              <div class="cert-mini cert-mini-sage">
                 <strong>TCF 2. Kademe Antrenör</strong>
                 <span>Türkiye Cimnastik Federasyonu onaylı resmi antrenörlük yetkinliği</span>
               </div>
-              <div class="cert-mini" style="background:var(--rose-soft);">
+              <div class="cert-mini cert-mini-rose">
                 <strong>M.E.B. Onaylı Masaj Sertifikası</strong>
                 <span>Sadece kadınlara özel profesyonel masaj ve terapi yetkinliği</span>
               </div>
@@ -119,26 +115,26 @@
 
           <div class="benchmark-card" id="yorumlar">
             <div>
-              <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
-                <span class="eyebrow" style="margin-bottom:0;" id="reviewsLiveBadge">Canlı Google Profili</span>
-                <span style="font-size:0.78rem; color:var(--ink-soft);">Bandırma / Balıkesir</span>
+              <div class="badge-row">
+                <span class="eyebrow eyebrow-no-mb" id="reviewsLiveBadge">Canlı Google Profili</span>
+                <span class="text-sm-ink-soft">Bandırma / Balıkesir</span>
               </div>
 
-              <div class="big-rating" style="margin-top:18px;">
+              <div class="big-rating big-rating-mt">
                 <span class="num live-rating-score">5.0</span>
                 <div>
                   <div class="stars">★★★★★</div>
-                  <div style="font-size:0.95rem; font-weight:600;"><span class="live-review-count">143</span> Google Yorumu</div>
+                  <div class="text-sm-weight"><span class="live-review-count">143</span> Google Yorumu</div>
                 </div>
               </div>
 
-              <p style="color:var(--ink-soft); font-size:0.91rem;">
+              <p class="p-sm-muted">
                 Puan ve yorumlar doğrudan Google İşletme Profilimizden gelir: <strong class="live-review-count">143</strong> yorumun ortalaması
                 <strong class="live-rating-score">5.0</strong>.
               </p>
             </div>
 
-            <div style="display:flex; flex-wrap:wrap; gap:10px;">
+            <div class="btn-row btn-row-gap10">
               <a href="https://www.google.com/maps/search/?api=1&query=Nisa+Pilates+St%C3%BCdyo+%C4%B0hsaniye+722+Sokak+Band%C4%B1rma" target="_blank" rel="noopener" class="btn btn-primary">
                 Google Haritalar'da Tümünü Gör ↗
               </a>
@@ -147,10 +143,10 @@
         </div>
 
         <!-- LIVE FEATURABLE REVIEWS FEED -->
-        <div class="reviews-toolbar reveal">
+        <div class="reviews-toolbar">
           <div>
-            <h2 style="font-size:2.2rem;">Gerçek Üye Yorumları</h2>
-            <p style="font-size:0.86rem; color:var(--ink-muted);">Google İşletme Profilinden otomatik güncellenir.</p>
+            <h2 class="h2-md">Gerçek Üye Yorumları</h2>
+            <p class="p-xs-muted">Google İşletme Profilinden otomatik güncellenir.</p>
           </div>
           <div class="filter-pills">
             <button type="button" class="filter-pill active" data-filter="all">Tüm Yorumlar</button>
@@ -159,21 +155,21 @@
           </div>
         </div>
 
-        <div id="googleReviewsMount" class="reviews-cards-grid reveal"></div>
+        <div id="googleReviewsMount" class="reviews-cards-grid"></div>
       </div>
     </section>
 
     <!-- FAQ -->
-    <section style="background:var(--bg-alt); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+    <section class="reviews-section">
       <div class="container">
-        <div class="section-head reveal" style="justify-content:center; text-align:center; margin-bottom:36px;">
+        <div class="section-head section-head-center">
           <div>
             <span class="eyebrow">Merak Edilenler</span>
             <h2>Sık Sorulan <span class="italic-accent">Sorular</span></h2>
           </div>
         </div>
 
-        <div class="faq-list reveal">
+        <div class="faq-list">
           <details class="faq-item" open>
             <summary>
               <span>Daha önce hiç pilates yapmadım, Reformer veya Grup Reformer'a katılabilir miyim?</span>
@@ -187,7 +183,7 @@
               <span>Profesyonel masaj hizmeti kimlere yönelik ve nasıl randevu alınır?</span>
               <span class="faq-plus">+</span>
             </summary>
-            <p>Profesyonel masaj hizmetimiz M.E.B. Onaylı Sertifikalı olarak <strong>sadece kadınlara özel</strong> verilmektedir. <a href="masaj.html" style="color:var(--sage); font-weight:600;">Masaj sayfamızdan</a> veya WhatsApp hattımızdan kolayca randevu oluşturabilirsiniz.</p>
+            <p>Profesyonel masaj hizmetimiz M.E.B. Onaylı Sertifikalı olarak <strong>sadece kadınlara özel</strong> verilmektedir. <a class="link-sage" href="masaj.html">Masaj sayfamızdan</a> veya WhatsApp hattımızdan kolayca randevu oluşturabilirsiniz.</p>
           </details>
 
           <details class="faq-item">
@@ -206,29 +202,29 @@
     <div class="container">
       <div class="footer-top">
         <div>
-          <strong class="serif" style="font-size:2rem; display:block; margin-bottom:8px;">Nisa Pilates Stüdyo</strong>
-          <p style="max-width:400px; font-size:0.88rem; color:rgba(231,223,211,0.72);">
+          <strong class="serif serif-2xl">Nisa Pilates Stüdyo</strong>
+          <p class="footer-desc">
             Bandırma’da kadınlara özel pilates ve masaj stüdyosu: TCF 2. Kademe Antrenör eşliğinde Reformer-Cadillac, Grup Reformer, Hamile Pilatesi, Fonksiyonel-Kardiyo ve M.E.B. Onaylı Masaj.
           </p>
         </div>
-        <div style="display:flex; gap:40px; flex-wrap:wrap; font-size:0.86rem;">
+        <div class="footer-columns">
           <div>
-            <strong style="display:block; margin-bottom:10px; color:#fff;">Sayfalar</strong>
-            <div style="display:grid; gap:7px;">
-              <a href="index.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">Ana Sayfa</a>
-              <a href="programlar.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">Pilates Programları</a>
-              <a href="masaj.html" style="color:var(--spa-accent); text-decoration:none;">Masaj</a>
-              <a href="hakkimizda.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">Hakkımızda &amp; Google Yorumları</a>
-              <a href="iletisim.html" style="color:rgba(231,223,211,0.72); text-decoration:none;">İletişim &amp; Konum</a>
+            <strong class="footer-heading">Sayfalar</strong>
+            <div class="footer-links">
+              <a class="footer-link" href="index.html">Ana Sayfa</a>
+              <a class="footer-link" href="programlar.html">Pilates Programları</a>
+              <a class="footer-link spa" href="masaj.html">Masaj</a>
+              <a class="footer-link" href="hakkimizda.html">Hakkımızda &amp; Google Yorumları</a>
+              <a class="footer-link" href="iletisim.html">İletişim &amp; Konum</a>
             </div>
           </div>
           <div>
-            <strong style="display:block; margin-bottom:10px; color:#fff;">İletişim &amp; Adres</strong>
-            <div style="display:grid; gap:7px; color:rgba(231,223,211,0.72);">
+            <strong class="footer-heading">İletişim &amp; Adres</strong>
+            <div class="footer-contact">
               <span>İhsaniye Mah. 722. Sok. No:50</span>
               <span>10200 Bandırma / Balıkesir</span>
               <span>Pzt–Cmt: 08:00 – 21:00</span>
-              <a href="tel:+905444631874" style="color:#fff; text-decoration:none; font-weight:600;">+90 544 463 18 74</a>
+              <a class="footer-tel" href="tel:+905444631874">+90 544 463 18 74</a>
             </div>
           </div>
         </div>
@@ -249,9 +245,9 @@
   </a>
 
   <div class="mobile-dock" role="group" aria-label="Hızlı İletişim">
-    <a href="tel:+905444631874" style="background:var(--ink); color:#F6F3EE;">Hemen Ara</a>
-    <a href="https://wa.me/905444631874?text=Merhaba%20Nisa%20Pilates%20St%C3%BCdyo%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" style="background:#1B8749; color:#fff;">WhatsApp</a>
-    <a href="https://www.google.com/maps/dir/?api=1&destination=Nisa+Pilates+St%C3%BCdyo+%C4%B0hsaniye+722+Sokak+No+50+Band%C4%B1rma" target="_blank" rel="noopener" style="background:#fff; color:var(--ink); border:1px solid var(--border);">Yol Tarifi</a>
+    <a class="dock-item dock-tel" href="tel:+905444631874">Hemen Ara</a>
+    <a class="dock-item dock-wa" href="https://wa.me/905444631874?text=Merhaba%20Nisa%20Pilates%20St%C3%BCdyo%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp</a>
+    <a class="dock-item dock-map" href="https://www.google.com/maps/dir/?api=1&destination=Nisa+Pilates+St%C3%BCdyo+%C4%B0hsaniye+722+Sokak+No+50+Band%C4%B1rma" target="_blank" rel="noopener">Yol Tarifi</a>
   </div>
 
   <script src="assets/app.js"></script>
