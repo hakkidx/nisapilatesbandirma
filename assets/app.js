@@ -137,6 +137,7 @@ function highlightActiveNav() {
 function initLiveStatus() {
   const dot = document.getElementById("liveStatusDot");
   const txt = document.getElementById("liveStatusText");
+  const pill = dot ? dot.closest(".status-pill") : null;
 
   function paint() {
     const t = new Date(new Date().toLocaleString("en-US", { timeZone: "Europe/Istanbul" }));
@@ -146,6 +147,7 @@ function initLiveStatus() {
 
     if (dot && txt) {
       dot.classList.toggle("closed", !isOpen);
+      if (pill) pill.classList.toggle("open", isOpen);
       if (isOpen) {
         txt.textContent = "Şu An Açık · Bugün 21:00’e kadar · Bandırma İhsaniye";
       } else {
@@ -183,6 +185,14 @@ function initBreathingVisualizer() {
     breathActive = false;
     breathTimers.forEach(clearTimeout);
     breathTimers = [];
+    breathTrigger.classList.remove("is-breathing");
+    breathCore.style.transition = "none";
+    breathCore.style.transform = "scale(1)";
+    const breathOuter = breathTrigger.querySelector(".breath-ring-outer");
+    if (breathOuter) {
+      breathOuter.style.transition = "none";
+      breathOuter.style.transform = "scale(1)";
+    }
     breathCore.className = "breath-ring-core";
     breathLabel.textContent = "Nefes";
     breathSub.textContent = "Denemek için tıkla";
@@ -191,6 +201,7 @@ function initBreathingVisualizer() {
 
   function runBreathCycle() {
     if (!breathActive) return;
+    void breathCore.offsetWidth;
     breathCore.className = "breath-ring-core inhale";
     breathLabel.textContent = "Nefes Al";
     breathSub.textContent = "Kaburgaları aç · 4 sn";
@@ -218,6 +229,7 @@ function initBreathingVisualizer() {
     if (breathActive) stopBreathing();
     else {
       breathActive = true;
+      breathTrigger.classList.add("is-breathing");
       breathBtn.textContent = "Nefes Ritmini Durdur";
       runBreathCycle();
     }

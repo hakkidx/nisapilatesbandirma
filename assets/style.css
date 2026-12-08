@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    Nisa Pilates StÃƒÂ¼dyo Ã¢â‚¬â€ Unslop Design System
    BandÃ„Â±rma / BalÃ„Â±kesir
    Part 1: Tokens, Reset, Typography, Layout, Buttons, Header & Drawer
@@ -1416,10 +1416,36 @@ body.drawer-open { overflow: hidden; }
   width: 9px;
   height: 9px;
   border-radius: 50%;
-  background: var(--accent);
+  background: #16A34A;
+  box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.16);
+  animation: pulseGreen 2s infinite;
   flex-shrink: 0;
 }
-.pulse-dot.closed { background: var(--accent); }
+[data-theme="dark"] .pulse-dot {
+  background: #22C55E;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.16);
+}
+.pulse-dot.closed {
+  background: #B87D63;
+  box-shadow: none;
+  animation: none;
+}
+[data-theme="dark"] .pulse-dot.closed {
+  background: #B87D63;
+}
+.status-pill.open {
+  border-color: rgba(22, 163, 74, 0.35);
+  background: rgba(22, 163, 74, 0.07);
+}
+[data-theme="dark"] .status-pill.open {
+  background: rgba(34, 197, 94, 0.12);
+  border-color: rgba(34, 197, 94, 0.35);
+}
+@keyframes pulseGreen {
+  0% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.6); }
+  70% { box-shadow: 0 0 0 10px rgba(22, 163, 74, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0); }
+}
 .hero-lead {
   font-size: 1.05rem;
   color: var(--ink-soft);
@@ -1572,33 +1598,50 @@ body.drawer-open { overflow: hidden; }
   position: absolute;
   inset: 0;
   border-radius: 50%;
-  border: 1px dashed var(--border);
+  border: 1px dashed rgba(62, 80, 66, 0.28);
+}
+[data-theme="dark"] .breath-ring-outer {
+  border-color: rgba(163, 189, 168, 0.28);
 }
 .breath-ring-core {
   width: 132px;
   height: 132px;
   border-radius: 50%;
-  background: var(--surface);
-  border: 1px solid var(--border);
+  background: rgba(62, 80, 66, 0.10);
+  border: 1.5px solid rgba(62, 80, 66, 0.36);
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  transition: transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+  transition: none;
   box-shadow: var(--shadow);
   padding: 10px;
 }
+[data-theme="dark"] .breath-ring-core {
+  background: rgba(163, 189, 168, 0.14);
+  border-color: rgba(163, 189, 168, 0.42);
+}
 .breath-ring-core.inhale {
-  transform: scale(1.12);
-  box-shadow: var(--shadow-float);
+  transition: transform 4s linear, background-color 4s ease, box-shadow 4s ease;
+  transform: scale(1.42);
+  background: rgba(62, 80, 66, 0.20);
+  box-shadow: 0 0 0 24px rgba(62, 80, 66, 0.10);
 }
 .breath-ring-core.hold {
-  transform: scale(1.12);
-  box-shadow: var(--shadow-float);
+  transform: scale(1.42);
+  background: rgba(62, 80, 66, 0.20);
+  box-shadow: 0 0 0 24px rgba(62, 80, 66, 0.10);
 }
 .breath-ring-core.exhale {
-  transform: scale(0.96);
+  transition: transform 6s linear, background-color 6s ease, box-shadow 6s ease;
+  transform: scale(1);
+  background: rgba(62, 80, 66, 0.20);
   box-shadow: var(--shadow);
+}
+[data-theme="dark"] .breath-ring-core.inhale,
+[data-theme="dark"] .breath-ring-core.hold,
+[data-theme="dark"] .breath-ring-core.exhale {
+  background: rgba(163, 189, 168, 0.24);
 }
 .breath-label {
   font-family: var(--serif);
